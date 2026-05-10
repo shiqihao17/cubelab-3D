@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #f7f4ef;
+  color: #171717;
+}
+
+.dark body {
+  background: #111318;
+  color: #f5f5f4;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.range {
+  accent-color: #16a34a;
+}
+
+@layer components {
+  .icon-btn {
+    @apply inline-flex h-10 w-10 items-center justify-center rounded-md border border-black/10 bg-white/70 text-stone-700 transition hover:bg-black/5 disabled:opacity-45 dark:border-white/10 dark:bg-white/5 dark:text-stone-100 dark:hover:bg-white/10;
+  }
+}
